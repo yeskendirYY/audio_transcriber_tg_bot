@@ -1,0 +1,25 @@
+# Environment
+.env
+
+# Virtual environment
+venv/
+
+# Database
+*.db
+
+# Downloaded audio files
+downloads/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
